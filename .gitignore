@@ -1,0 +1,29 @@
+# API Keys and Secrets
+zai_config
+zai_config.ps1
+*.key
+*.secret
+.env
+.env.*
+
+# Claude Code local settings (may contain secrets)
+.claude/settings.local.json
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
